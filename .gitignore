@@ -1,0 +1,11 @@
+.idea
+src.iml
+.mvn
+.DS_Store
+/target
+*.iml
+COMP1549-2026-CW-description-main.pdf
+/logs
+/data
+MARK_BREAKDOWN.md
+/src/main/java/io/monolith/benchmarks
